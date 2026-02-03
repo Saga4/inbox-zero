@@ -5,7 +5,8 @@ export function escapeHtml(text: string): string {
 }
 
 export function truncate(str: string, length: number) {
-  return str.length > length ? `${str.slice(0, length)}...` : str;
+  const len = str.length;
+  return len > length ? str.slice(0, length) + '...' : str;
 }
 
 export function removeExcessiveWhitespace(str: string) {
